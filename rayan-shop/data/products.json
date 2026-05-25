@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1",
+    "name": "Rayan Essential Tee",
+    "category": "t-shirts",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "rating": 4.9,
+    "bestseller": true,
+    "featured": true,
+    "description": "Premium cotton streetwear tee with minimal branding."
+  },
+  {
+    "id": "2",
+    "name": "Urban Black Ensemble",
+    "category": "ensembles",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=800&q=80",
+    "rating": 4.8,
+    "bestseller": true,
+    "featured": false,
+    "description": "Full luxury streetwear set — jacket and pants."
+  },
+  {
+    "id": "3",
+    "name": "Rayan Air Runner",
+    "category": "shoes",
+    "price": 749,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    "rating": 5,
+    "bestseller": true,
+    "featured": true,
+    "description": "Limited edition sneakers with premium comfort."
+  },
+  {
+    "id": "4",
+    "name": "Slim Fit Street Jeans",
+    "category": "jeans-pants",
+    "price": 449,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80",
+    "rating": 4.7,
+    "bestseller": false,
+    "featured": false,
+    "description": "Dark wash denim with luxury street fit."
+  },
+  {
+    "id": "5",
+    "name": "Silver Chain Set",
+    "category": "accessories",
+    "price": 199,
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbead0ca?w=800&q=80",
+    "rating": 4.6,
+    "bestseller": false,
+    "featured": false,
+    "description": "Premium silver-plated accessories collection."
+  },
+  {
+    "id": "6",
+    "name": "Rayan Noir Eau de Parfum",
+    "category": "perfumes",
+    "price": 549,
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80",
+    "rating": 4.9,
+    "bestseller": true,
+    "featured": true,
+    "description": "Bold masculine fragrance with woody notes."
+  },
+  {
+    "id": "7",
+    "name": "Oversized Logo Hoodie",
+    "category": "t-shirts",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "rating": 4.8,
+    "bestseller": false,
+    "featured": true,
+    "description": "Heavyweight hoodie with embroidered logo."
+  },
+  {
+    "id": "8",
+    "name": "Cargo Street Pants",
+    "category": "jeans-pants",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
+    "rating": 4.5,
+    "bestseller": false,
+    "featured": false,
+    "description": "Utility cargo pants with premium fabric."
+  },
+  {
+    "id": "9",
+    "name": "Leather Crossbody Bag",
+    "category": "accessories",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+    "rating": 4.7,
+    "bestseller": false,
+    "featured": false,
+    "description": "Minimal leather bag for everyday luxury."
+  },
+  {
+    "id": "10",
+    "name": "Monochrome Tracksuit",
+    "category": "ensembles",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1515886657613-9f3525f0c798?w=800&q=80",
+    "rating": 4.9,
+    "bestseller": true,
+    "featured": true,
+    "description": "Premium tracksuit in black and silver accents."
+  },
+  {
+    "id": "11",
+    "name": "High-Top Street Boots",
+    "category": "shoes",
+    "price": 649,
+    "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=800&q=80",
+    "rating": 4.6,
+    "bestseller": false,
+    "featured": false,
+    "description": "Bold high-top boots for urban style."
+  },
+  {
+    "id": "12",
+    "name": "Rayan Intense Parfum",
+    "category": "perfumes",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261b?w=800&q=80",
+    "rating": 5,
+    "bestseller": false,
+    "featured": true,
+    "description": "Intense long-lasting luxury fragrance."
+  }
+]
